@@ -23,7 +23,7 @@ svg{width:19px;height:19px;flex:none}
 .bar a:focus-visible{outline-offset:-3px}
 .page{display:grid;grid-template-columns:240px minmax(0,1fr);gap:72px;padding:52px 0 40px}
 .profile{position:sticky;top:104px;align-self:start}
-.avatar{display:grid;place-items:center;width:132px;height:132px;border-radius:50%;background:var(--accent);color:#fff;font-size:2.9rem;font-weight:600;letter-spacing:.01em;margin-bottom:22px}
+.avatar{display:block;width:176px;height:176px;border-radius:50%;object-fit:cover;border:1px solid var(--line);margin-bottom:22px}
 h1{font-size:1.7rem;line-height:1.2;font-weight:700;letter-spacing:-.02em}
 .role{margin-top:8px;color:var(--soft);line-height:1.45}
 .role strong{display:block;color:var(--ink);font-weight:600}
@@ -64,8 +64,8 @@ footer{border-top:1px solid var(--line);color:var(--soft);font-size:.9rem}
 footer p{padding:22px 0}
 @media(max-width:860px){
 .page{display:block;padding-top:32px}
-.profile{position:static;display:grid;grid-template-columns:84px 1fr;gap:0 18px;align-items:center;margin-bottom:34px}
-.avatar{width:84px;height:84px;font-size:1.85rem;margin:0}
+.profile{position:static;display:grid;grid-template-columns:92px 1fr;gap:0 18px;align-items:center;margin-bottom:34px}
+.avatar{width:92px;height:92px;margin:0}
 h1{font-size:1.5rem}
 .links{grid-column:1/-1;grid-template-columns:1fr 1fr;margin-top:18px}
 .bar nav{gap:4px 20px;flex-wrap:wrap;padding:8px 0}
@@ -97,8 +97,7 @@ section{margin-top:46px}
 
 <div class="wrap page">
 <header class="profile">
-  <!-- To use a photo, replace this div with: <img class="avatar" src="photo.jpg" alt="Parush Gera" style="object-fit:cover"> -->
-  <div class="avatar" aria-hidden="true">PG</div>
+  <img class="avatar" src="photo.jpg" width="800" height="800" alt="Parush Gera">
   <div>
     <h1>Parush Gera, PhD</h1>
     <p class="role"><strong>Sr. Staff Machine Learning Engineer</strong> Palo Alto Networks</p>
