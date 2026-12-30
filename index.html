@@ -27,6 +27,7 @@ svg{width:19px;height:19px;flex:none}
 h1{font-size:1.7rem;line-height:1.2;font-weight:700;letter-spacing:-.02em}
 .role{margin-top:8px;color:var(--soft);line-height:1.45}
 .role strong{display:block;color:var(--ink);font-weight:600}
+.degree{margin-top:14px;font-size:.95rem}
 .links{display:grid;gap:4px;margin:22px 0 0 -10px}
 .links a{display:flex;align-items:center;gap:11px;padding:6px 10px;border-radius:7px;color:var(--ink);text-decoration:none}
 .links svg{color:var(--accent)}
@@ -36,6 +37,8 @@ h1{font-size:1.7rem;line-height:1.2;font-weight:700;letter-spacing:-.02em}
 section{margin-top:58px}
 h2{font-size:1.5rem;line-height:1.25;font-weight:700;letter-spacing:-.018em;margin-bottom:22px}
 h3{font-size:1.06rem;line-height:1.42;font-weight:650}
+.news{display:grid;grid-template-columns:118px minmax(0,1fr);gap:24px;align-items:baseline}
+.news+.news{margin-top:14px}
 .pub{display:grid;grid-template-columns:118px minmax(0,1fr);gap:24px;padding:20px 0;border-top:1px solid var(--line)}
 .pub:last-child{border-bottom:1px solid var(--line)}
 .badge{display:block;padding:5px 8px;border-radius:5px;background:var(--accent);color:#fff;font-size:.8rem;line-height:1.3;font-weight:650;text-align:center}
@@ -77,6 +80,7 @@ section{margin-top:46px}
 @media(max-width:560px){
 .wrap{width:calc(100% - 40px)}
 .pub{grid-template-columns:1fr;gap:9px}
+.news{grid-template-columns:1fr;gap:2px}
 .venue{display:flex;align-items:center;gap:10px}
 .year{margin:0}
 .edu{grid-template-columns:1fr}
@@ -89,10 +93,11 @@ section{margin-top:46px}
 <div class="bar"><nav class="wrap" aria-label="Sections">
   <a href="#about">About</a>
   <a href="#publications">Publications</a>
-  <a href="#patent">Patent</a>
   <a href="#experience">Experience</a>
   <a href="#education">Education</a>
+  <a href="#patent">Patent</a>
   <a href="#service">Service</a>
+  <a href="#news">News</a>
 </nav></div>
 
 <div class="wrap page">
@@ -101,6 +106,7 @@ section{margin-top:46px}
   <div>
     <h1>Parush Gera, PhD</h1>
     <p class="role"><strong>Sr. Staff Machine Learning Engineer</strong> Palo Alto Networks</p>
+    <p class="role degree"><strong>PhD in Computer Science and Engineering, 2025</strong> University of South Florida</p>
   </div>
   <nav class="links" aria-label="Profiles">
       <a href="mailto:parush.edu@gmail.com"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg><span>Email</span></a>
@@ -171,14 +177,6 @@ section{margin-top:46px}
   <p class="more">The full list is on <a href="https://scholar.google.com/citations?user=CQ_Kf8QAAAAJ">Google Scholar</a>.</p>
 </section>
 
-<section id="patent">
-  <h2>Patent</h2>
-  <div class="patent">
-    <h3>Adaptive Rate Limiter Based on Transactional Heuristics and Artificial Intelligence</h3>
-    <p>U.S. Patent No. 12,744,761 B2, granted September 22, 2026. With Manish Pathak, Krishna Murthy Pokuri and Sankar muthu Paramasivam.</p>
-  </div>
-</section>
-
 <section id="experience">
   <h2>Experience</h2>
   <ul>
@@ -204,12 +202,27 @@ section{margin-top:46px}
   </ul>
 </section>
 
+<section id="patent">
+  <h2>Patent</h2>
+  <div class="patent">
+    <h3>Adaptive Rate Limiter Based on Transactional Heuristics and Artificial Intelligence</h3>
+    <p>U.S. Patent No. 12,744,761 B2, granted September 22, 2026. With Manish Pathak, Krishna Murthy Pokuri and Sankar muthu Paramasivam.</p>
+  </div>
+</section>
+
 <section id="service">
   <h2>Service</h2>
   <ul class="service">
     <li><h3>Program committees</h3><p>*SEM 2026 (reviewer), IEEE FG 2026, InterID 2023, NLP4IF 2021</p></li>
     <li><h3>Conference reviewing</h3><p>ICWSM (2026, 2027), COLM (2024, 2026), CSCW 2026, IEEE FG 2025, SBP-BRiMS 2025</p></li>
     <li><h3>Journal reviewing</h3><p>Scientific Reports, ACM Transactions on Internet Technology, ACM Journal of Data and Information Quality</p></li>
+  </ul>
+</section>
+
+<section id="news">
+  <h2>News</h2>
+  <ul>
+    <li class="news"><span class="meta">Fall 2023</span><p>The University of South Florida featured my machine learning internship at Palo Alto Networks in its <a href="https://www.usf.edu/engineering/news/2023/fall2023internship.aspx">Fall 2023 Internship Feature</a>.</p></li>
   </ul>
 </section>
 </main>
